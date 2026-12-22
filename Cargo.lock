@@ -5,7 +5,7 @@ version = 4
 [[package]]
 name = "zclap"
 version = "0.1.5"
-source = "git+https://github.com/LIghtJUNction/zclap.git#92717ec94a014bc4c3cc94416df0f0cdecc681d8"
+source = "git+https://github.com/LIghtJUNction/zclap.git#77a266e02e2a2cc62bfcb5bb14fbc9f50a0a4fc8"
 
 [[package]]
 name = "zdot"
